@@ -10,8 +10,6 @@ class UserController extends Controller
     {
         $users = User::with('nicknames')->get();
 
-        return response()->json([
-            'users' => $users
-        ]);
+        return response()->json(['users' => $users]);
     }
 }

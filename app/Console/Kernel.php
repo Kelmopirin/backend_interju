@@ -7,9 +7,8 @@ use App\Jobs\CreateRandomNickname;
 
 class Kernel extends ConsoleKernel
 {
-    protected function schedule(Schedule $schedule)
+    public function schedule(Schedule $schedule)
     {
-        // A job percenkénti futtatása
         $schedule->job(new CreateRandomNickname)->everyMinute();
     }
 
